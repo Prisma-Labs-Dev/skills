@@ -12,6 +12,14 @@ This fork keeps one deliberate behavior change relative to upstream:
 The goal is to keep the fork easy to rebase while removing that extra
 post-install prompt.
 
+Published package name:
+
+```bash
+npx @prisma-labs/skills add <source>
+```
+
+The installed CLI binary remains `skills`.
+
 <!-- agent-list:start -->
 
 Supports **OpenCode**, **Claude Code**, **Codex**, **Cursor**, and [41 more](#available-agents).
