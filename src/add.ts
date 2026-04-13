@@ -5,6 +5,7 @@ import { homedir } from 'os';
 import { sep } from 'path';
 import { parseSource, getOwnerRepo, parseOwnerRepo, isRepoPrivate } from './source-parser.ts';
 import { searchMultiselect } from './prompts/search-multiselect.ts';
+import { ENABLE_FIND_SKILLS_SUGGESTION } from './constants.ts';
 
 // Helper to check if a value is a cancel symbol (works with both clack and our custom prompts)
 const isCancelled = (value: unknown): value is symbol => typeof value === 'symbol';
@@ -1791,6 +1792,7 @@ async function promptForFindSkills(
   options?: AddOptions,
   targetAgents?: AgentType[]
 ): Promise<void> {
+  if (!ENABLE_FIND_SKILLS_SUGGESTION) return;
   // Skip if already dismissed or not in interactive mode
   if (!process.stdin.isTTY) return;
   if (options?.yes) return;

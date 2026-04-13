@@ -2,6 +2,16 @@
 
 The CLI for the open agent skills ecosystem.
 
+## Prisma Labs Fork
+
+This fork keeps one deliberate behavior change relative to upstream:
+
+- it does not suggest installing the `find-skills` skill after a successful
+  `skills add`
+
+The goal is to keep the fork easy to rebase while removing that extra
+post-install prompt.
+
 <!-- agent-list:start -->
 
 Supports **OpenCode**, **Claude Code**, **Codex**, **Cursor**, and [41 more](#available-agents).

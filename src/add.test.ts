@@ -5,6 +5,7 @@ import { tmpdir } from 'os';
 import { runCli } from './test-utils.ts';
 import { shouldInstallInternalSkills } from './skills.ts';
 import { parseAddOptions } from './add.ts';
+import { ENABLE_FIND_SKILLS_SUGGESTION } from './constants.ts';
 
 describe('add command', () => {
   let testDir: string;
@@ -484,5 +485,11 @@ This is a test skill for -y flag mode testing.
     expect(result.stdout).not.toContain("One-time prompt - you won't be asked again");
     // Should complete successfully
     expect(result.exitCode).toBe(0);
+  });
+});
+
+describe('fork defaults', () => {
+  it('disables the post-install find-skills suggestion', () => {
+    expect(ENABLE_FIND_SKILLS_SUGGESTION).toBe(false);
   });
 });

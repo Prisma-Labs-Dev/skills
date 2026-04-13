@@ -84,11 +84,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vercel-labs/skills.git"
+    "url": "git+https://github.com/Prisma-Labs-Dev/skills.git"
   },
-  "homepage": "https://github.com/vercel-labs/skills#readme",
+  "homepage": "https://github.com/Prisma-Labs-Dev/skills#readme",
   "bugs": {
-    "url": "https://github.com/vercel-labs/skills/issues"
+    "url": "https://github.com/Prisma-Labs-Dev/skills/issues"
   },
   "author": "",
   "license": "MIT",
